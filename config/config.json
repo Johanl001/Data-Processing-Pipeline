@@ -1,0 +1,92 @@
+{
+  "paths": {
+    "raw_data_dir": "data/raw",
+    "processed_data_dir": "data/processed",
+    "output_dir": "output",
+    "reports_dir": "output/reports",
+    "visuals_dir": "output/visuals"
+  },
+  "ingestion": {
+    "default_encoding": "utf-8",
+    "supported_formats": [".csv", ".xlsx", ".xls"]
+  },
+  "cleaning": {
+    "missing_value_strategy": "fill",
+    "missing_value_fill_method": "median",
+    "remove_duplicates": true,
+    "standardize_columns": true,
+    "fix_data_types": true,
+    "outlier_detection": {
+      "enabled": false,
+      "method": "iqr"
+    }
+  },
+  "transformation": {
+    "feature_engineering": {
+      "enabled": true,
+      "features": [
+        {
+          "name": "date_month",
+          "type": "datetime_extract",
+          "source_column": "date",
+          "extract": "month"
+        },
+        {
+          "name": "date_year",
+          "type": "datetime_extract",
+          "source_column": "date",
+          "extract": "year"
+        }
+      ]
+    },
+    "normalization": {
+      "enabled": false,
+      "method": "minmax",
+      "columns": []
+    },
+    "encoding": {
+      "enabled": true,
+      "method": "label",
+      "columns": []
+    }
+  },
+  "analysis": {
+    "summary_statistics": true,
+    "correlation_analysis": true,
+    "trend_detection": {
+      "enabled": true,
+      "date_column": "date",
+      "value_column": "revenue"
+    },
+    "distribution_analysis": true
+  },
+  "visualization": {
+    "enabled": true,
+    "plots": [
+      {
+        "type": "distribution",
+        "column": "revenue"
+      },
+      {
+        "type": "bar_chart",
+        "x": "product_category",
+        "y": "revenue"
+      },
+      {
+        "type": "trend",
+        "date_column": "date",
+        "value_column": "revenue"
+      },
+      {
+        "type": "heatmap"
+      }
+    ]
+  },
+  "reporting": {
+    "enabled": true,
+    "format": "html",
+    "include_visualizations": true,
+    "include_statistics": true,
+    "include_insights": true
+  }
+}

@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Processing Pipeline - Analysis Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #7f8c8d;
+            margin-top: 20px;
+        }
+        .metadata {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .insight {
+            background-color: #e8f4f8;
+            padding: 10px 15px;
+            margin: 10px 0;
+            border-left: 4px solid #3498db;
+            border-radius: 3px;
+        }
+        .visualization {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .visualization img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .stat-card h4 {
+            margin: 0 0 10px 0;
+            color: #2c3e50;
+        }
+        .trend-box {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Data Processing Pipeline - Analysis Report</h1>
+        
+        <div class="metadata">
+            <p><strong>Generated:</strong> 2026-04-13 20:29:22</p>
+            <p><strong>Dataset Shape:</strong> 1000 rows × 16 columns</p>
+        </div>
+        
+        <h2>🔑 Key Insights</h2>
+        
+        <div class="insight">
+            Dataset contains 1,000 rows and 16 columns
+        </div>
+        
+        <div class="insight">
+            No missing values detected
+        </div>
+        
+        <div class="insight">
+            10 numeric columns found
+        </div>
+        
+        <div class="insight">
+            Trend analysis: Decreasing trend detected in 'revenue'
+        </div>
+        
+        
+        
+        <h2>📈 Trend Analysis</h2>
+        <div class="trend-box">
+            <p><strong>Column:</strong> revenue</p>
+            <p><strong>Trend Direction:</strong> decreasing</p>
+            <p><strong>Slope:</strong> -1.5432</p>
+            <p><strong>Data Points:</strong> 535</p>
+            
+            <p><strong>Date Range:</strong> 2022-01-01 00:00:00 to 2023-12-31 00:00:00</p>
+            
+        </div>
+        
+        
+        <h2>📋 Dataset Overview</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h4>Total Rows</h4>
+                <p style="font-size: 24px; font-weight: bold; color: #2c3e50;">1,000</p>
+            </div>
+            <div class="stat-card">
+                <h4>Total Columns</h4>
+                <p style="font-size: 24px; font-weight: bold; color: #2c3e50;">16</p>
+            </div>
+            <div class="stat-card">
+                <h4>Numeric Columns</h4>
+                <p style="font-size: 24px; font-weight: bold; color: #2c3e50;">10</p>
+            </div>
+            <div class="stat-card">
+                <h4>Categorical Columns</h4>
+                <p style="font-size: 24px; font-weight: bold; color: #2c3e50;">6</p>
+            </div>
+        </div>
+        
+        
+        
+        
+        <h2>📊 Distribution Analysis</h2>
+        <table>
+            <tr>
+                <th>Column</th>
+                <th>Mean</th>
+                <th>Median</th>
+                <th>Std Dev</th>
+                <th>Min</th>
+                <th>Max</th>
+                <th>Skewness</th>
+            </tr>
+            
+            <tr>
+                <td>quantity</td>
+                <td>24.59</td>
+                <td>24.00</td>
+                <td>13.71</td>
+                <td>1.00</td>
+                <td>49.00</td>
+                <td>0.05</td>
+            </tr>
+            
+            <tr>
+                <td>unit_price</td>
+                <td>252.79</td>
+                <td>251.84</td>
+                <td>138.10</td>
+                <td>10.01</td>
+                <td>498.93</td>
+                <td>-0.00</td>
+            </tr>
+            
+            <tr>
+                <td>customer_rating</td>
+                <td>2.96</td>
+                <td>3.00</td>
+                <td>1.14</td>
+                <td>1.00</td>
+                <td>5.00</td>
+                <td>0.02</td>
+            </tr>
+            
+            <tr>
+                <td>revenue</td>
+                <td>6374.81</td>
+                <td>4923.99</td>
+                <td>5471.79</td>
+                <td>13.84</td>
+                <td>23924.25</td>
+                <td>0.93</td>
+            </tr>
+            
+            <tr>
+                <td>date_encoded</td>
+                <td>268.22</td>
+                <td>273.00</td>
+                <td>156.10</td>
+                <td>0.00</td>
+                <td>534.00</td>
+                <td>-0.02</td>
+            </tr>
+            
+            <tr>
+                <td>product_category_encoded</td>
+                <td>1.98</td>
+                <td>2.00</td>
+                <td>1.42</td>
+                <td>0.00</td>
+                <td>4.00</td>
+                <td>0.04</td>
+            </tr>
+            
+            <tr>
+                <td>product_name_encoded</td>
+                <td>12.03</td>
+                <td>12.00</td>
+                <td>7.10</td>
+                <td>0.00</td>
+                <td>24.00</td>
+                <td>-0.00</td>
+            </tr>
+            
+            <tr>
+                <td>customer_id_encoded</td>
+                <td>101.03</td>
+                <td>103.00</td>
+                <td>55.75</td>
+                <td>0.00</td>
+                <td>194.00</td>
+                <td>-0.06</td>
+            </tr>
+            
+            <tr>
+                <td>region_encoded</td>
+                <td>1.93</td>
+                <td>2.00</td>
+                <td>1.42</td>
+                <td>0.00</td>
+                <td>4.00</td>
+                <td>0.13</td>
+            </tr>
+            
+            <tr>
+                <td>payment_method_encoded</td>
+                <td>2.04</td>
+                <td>2.00</td>
+                <td>1.37</td>
+                <td>0.00</td>
+                <td>4.00</td>
+                <td>-0.12</td>
+            </tr>
+            
+        </table>
+        
+        
+        
+        <h2>📸 Visualizations</h2>
+        
+        <div class="visualization">
+            <img src="output/visuals\distribution_revenue_20260413_202918.png" alt="Visualization">
+        </div>
+        
+        <div class="visualization">
+            <img src="output/visuals\bar_chart_product_category_revenue_20260413_202920.png" alt="Visualization">
+        </div>
+        
+        <div class="visualization">
+            <img src="output/visuals\trend_revenue_20260413_202921.png" alt="Visualization">
+        </div>
+        
+        <div class="visualization">
+            <img src="output/visuals\correlation_heatmap_20260413_202921.png" alt="Visualization">
+        </div>
+        
+        
+        
+        <hr style="margin: 40px 0; border: none; border-top: 2px solid #ecf0f1;">
+        <p style="text-align: center; color: #7f8c8d; font-size: 12px;">
+            Report generated by Data Processing Pipeline | 2026-04-13 20:29:22
+        </p>
+    </div>
+</body>
+</html>
+        
